@@ -23,7 +23,7 @@ I found a large amount of controller based instruments including drum patches an
 
 The next step was to start building all of the controls for the arpeggiator including the counter, tap tempo, FX and a few other patches that didn’t work out in the end. I start with the tap tempo which can be found within the counter sub patch within the included files.
 
-
+https://scontent.flhr3-1.fna.fbcdn.net/v/t1.0-9/18740209_10203478475718062_6983010641642256536_n.jpg?oh=b3539061457ee365cb645545683a060c&oe=59A3C5E5
 
 
 
