@@ -51,7 +51,7 @@ https://scontent.flhr3-1.fna.fbcdn.net/v/t1.0-9/18740209_10203478475718062_69830
 
 
 
-![](http://tinypic.com/r/2q9e25z/9)
+https://scontent.flhr3-1.fna.fbcdn.net/v/t1.0-0/p206x206/18765592_10203478473638010_1807441857933878348_n.jpg?oh=8e4a1defcf3cc3fd3a07c232c6694102&oe=59A52ED0
 
 
 
@@ -63,9 +63,8 @@ Fig-3 above shows the counter section of the arpeggiator. Operated by using the 
 
 
 
+https://scontent.flhr3-1.fna.fbcdn.net/v/t1.0-9/18670801_10203478474318027_8627787469977249267_n.jpg?oh=3d5b9e18be8fc09e41cd867d4964a3f2&oe=59E8D5F4
 
-
-http://tinypic.com/r/1692qt3/9
 
 
 	
@@ -77,10 +76,9 @@ Fig-4 is a part of the patch that relates to the counter. If the X button is hel
 
 
 
+https://scontent.flhr3-1.fna.fbcdn.net/v/t1.0-0/p206x206/18622318_10203478474078021_3515082269204859324_n.jpg?oh=3f10e1d8b75d5ac81b8da541f4a2161f&oe=59A1E5E2
 
 
-
-![](http://tinypic.com/r/153b4sz/9)
 
 
 
@@ -89,9 +87,7 @@ Fig-4 is a part of the patch that relates to the counter. If the X button is hel
 The next modular patch to be built was the effects section. Above in Fig-5 is a simple delay and reverb which are situated just before the output. This are controlled using the square button for the reverb and circle button for the delay. The more presses the patch receives the high the wet dry signal goes on the effects. They can also be reset to zero using the triangle button.   
 
 
-
-
-![](http://tinypic.com/r/2numyo1/9)
+https://scontent.flhr3-1.fna.fbcdn.net/v/t1.0-0/p206x206/18664556_10203478475638060_2665170609290415878_n.jpg?oh=06f89a95bbefc2f1bb0e631936640fab&oe=59BF1ED9
 
 
 
@@ -102,7 +98,7 @@ The final piece of the puzzle is the scale select function. This is activated us
 
 
 
-![](http://tinypic.com/r/33fez9x/9)
+https://scontent.flhr3-1.fna.fbcdn.net/v/t1.0-0/p206x206/18664705_10203478473718012_6101789698500358032_n.jpg?oh=c016ec83092604fc43eb3fd35ece40a8&oe=59BD7D20
 
 
 
