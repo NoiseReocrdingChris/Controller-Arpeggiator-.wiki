@@ -21,7 +21,7 @@ I found a large amount of controller based instruments including drum patches an
 
  ![](http://oi67.tinypic.com/ayvkh2.jpg)picture above (fig -1) this is a basic Hid object which for windows operators like myself has to be a Hidin object which works the same of the Mac Hid equivalent. The grid at the top of the patch after the band and start objects relates to the amount of inputs PD is reading from. One clicking the print devices button a list of available devices will appear in the PD window with a number attached to each. Once the correct number for your controller has been selected and the open message has been selected PD will then start reading the incoming information from the controller device. As can be seen from Fig – 1 there are 23inputs coming from the controller which can be patched to any function within PD. 
 
-The next step was to start building all of the controls for the arpeggiator including the counter, tap tempo, FX and a few other patches that didn’t work out in the end. I start with the tap tempo which can be found within the counter sub patch within the included files. ![](http://tinypic.com/r/ixa6m9/9)
+The next step was to start building all of the controls for the arpeggiator including the counter, tap tempo, FX and a few other patches that didn’t work out in the end. I start with the tap tempo which can be found within the counter sub patch within the included files.
 
 
 
